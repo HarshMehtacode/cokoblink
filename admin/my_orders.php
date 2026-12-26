@@ -1,0 +1,1 @@
+SELECT * FROM orders WHERE user_id = $_SESSION['user_id']
